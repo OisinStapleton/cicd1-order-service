@@ -41,3 +41,5 @@ Survival is due to the use of volumes which do not remove the image permanently 
 
 
 ![Catalog and Order Docker images](images/docker-images.png.png) 
+
+Image ID taken from DockerDesktop Catalogservice - sha256:e71b3d5a5e4f8178563e3dd9081b3c2c374912948a3def080687c47a54e8e768
