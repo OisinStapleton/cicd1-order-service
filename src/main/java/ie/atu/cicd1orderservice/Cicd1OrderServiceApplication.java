@@ -2,7 +2,10 @@ package ie.atu.cicd1orderservice;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.cloud.openfeign.EnableFeignClients;
 
+//comment for pull request
+@EnableFeignClients
 @SpringBootApplication
 public class Cicd1OrderServiceApplication {
 
